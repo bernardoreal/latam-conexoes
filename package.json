@@ -1,0 +1,15 @@
+{
+  "name": "latam-jpa-connections",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler pages dev public --port 8788",
+    "test": "node --test tests/search.test.js",
+    "check": "node --test tests/search.test.js && node --check public/app.js && node --check functions/api/search.js && node --check functions/api/config.js",
+    "deploy": "wrangler pages deploy public --project-name latam-jpa-connections"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
