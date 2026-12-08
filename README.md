@@ -115,3 +115,10 @@ Depois, abra o endereço local informado pelo Wrangler.
 - O destino aceita um código IATA de três letras (por exemplo: `GRU`, `GIG`, `MIA`). O código é enviado como `airportCode`; prefira um código de aeroporto para resultados mais previsíveis.
 - O filtro LATAM padrão é `LA`. Caso o conteúdo Sabre da sua conta deva incluir outros códigos comerciais do grupo LATAM, ajuste `LATAM_MARKETING_CODES` com uma lista separada por vírgulas após validar os códigos com sua equipe de conteúdo/distribuição.
 - O Sabre permite até 1.000 ofertas por resposta do Flight Shop; a solicitação usa esse limite documentado. A API ainda pode retornar menos ofertas, conforme as fontes de conteúdo habilitadas e os critérios da busca.
+
+
+## Identidade visual LATAM
+
+A interface aplica uma adaptação do guia visual LATAM (janeiro de 2023): índigo como cor predominante, coral para chamadas de ação e destaques, branco como base e tipografia Trebuchet MS como alternativa quando LATAM Sans não estiver disponível. O projeto não incorpora nem redistribui arquivos proprietários de fonte ou logotipo. A aplicação continua identificada como ferramenta independente e não oficial.
+
+Referência: [LATAM Airlines Brand Guide — Visual Identity](https://brand.marketinglatam.net/cms/wp-content/uploads/2022/10/Brand-Guide-Latam-Airlines-Enero-2023.pdf).
