@@ -1,0 +1,9 @@
+# Copie este arquivo para .dev.vars e preencha com suas credenciais Sabre.
+# Nunca envie .dev.vars ao Git ou compartilhe este arquivo com outras pessoas.
+SABRE_CLIENT_ID=seu-client-id
+SABRE_CLIENT_SECRET=seu-client-secret
+SABRE_ENV=cert
+# SABRE_PCC=ABCD
+# LATAM_MARKETING_CODES=LA
+# TURNSTILE_SITE_KEY=chave-publica
+# TURNSTILE_SECRET_KEY=segredo-turnstile
